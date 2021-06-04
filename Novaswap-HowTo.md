@@ -118,4 +118,6 @@ Novaswap protocol is goverened and upgraded by NOVA token holders. Any addresses
 
 Click `Unlock Voting` to set a delegator, any address can be set to be a delegator including your own address. Account can submit proposals only if the number of votes delegated exceeds 1M.
 
+<img src="https://github.com/NovaSwap/Novaswap/wiki/proposal.png" width="600px"/>
+
 We now open the Vote for testing only. For mainnet, users should post theirs proposals to the [Forum for governance](https://forum.dera.finance/category/10) first. After discussion, proposals can be submitted, accounts can vote on this page.
