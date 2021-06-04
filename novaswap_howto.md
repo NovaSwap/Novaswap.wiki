@@ -32,7 +32,7 @@ After you get your tRNA from faucet, you can get ready for `Novaswap testnet`.
 
 Visit https://novaswap.finance to open Novaswap app. The entire interface is displayed as below.
 
-![novaswap](swap.png)
+![novaswap](swap.png){:width="200px"}
 
 1. Area ① is the menu area to select different functions
     * Swap - Used for swap transactions
