@@ -32,7 +32,7 @@ After you get your tRNA from faucet, you can get ready for `Novaswap testnet`.
 
 Visit https://novaswap.finance to open Novaswap app. The entire interface is displayed as below.
 
-<img src="https://github.com/NovaSwap/Novaswap/wiki/swap1.png" width="400px"/>
+![swap.png](./swap.png)
 
 1. Area ① is the menu area to select different functions
     * Swap - Used for swap transactions
@@ -50,15 +50,14 @@ Visit https://novaswap.finance to open Novaswap app. The entire interface is dis
 4. Area ④ is the Main operating area
 
 ### Swap
-![swap.png](swap1.png)
+<img src="https://github.com/NovaSwap/Novaswap/wiki/swap1.png" width="400px"/>
 1. Choose the token you want to pay
 2. Select the token you want to get
 3. If you swap for the first time, you need to click Approve to add trust
 4. After confirming the exchange amount, click `Swap`, and after reconfirming, click `Confirm Swap`
 5. Metamask plug-in will pop up, confirm and send the transaction
 6. Waiting for the transaction confirmation. A prompt will pop up on the page after that, You can click the link to view the transaction detail on [GeneChain Scan](http://scan-testnet.genechain.io/) (optional)
-![swap_result](swap_result.png){:height="200px" width="200px"}
-
+<img src="https://github.com/NovaSwap/Novaswap/wiki/swap_result.png" width="200px"/>
 #### Configuration
 Click the gear icon to open the Swap settings.
 ![swap_conf](swap_conf.png){:width="200px"}
